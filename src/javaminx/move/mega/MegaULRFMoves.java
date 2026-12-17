@@ -3,7 +3,12 @@ package javaminx.move.mega;
 
 import javaminx.data.models.Megaminx;
 
-public class MegaULRFMoves {
+public class MegaULRFMoves extends MegaminxMoves {
+
+    public MegaULRFMoves(){
+        super();
+    }
+
     public Megaminx moveU(Megaminx minx){
         //todo: implement this
         return minx;

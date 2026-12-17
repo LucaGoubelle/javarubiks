@@ -42,6 +42,14 @@ public class KilominxKeyListener extends MinxKeyListener implements KeyListener 
                 this.minxComponent.setMinx(this.kilominxMover.simpleMove((Kilominx) this.minxComponent.getMinx(), "y'"));
                 this.minxComponent.repaint();
                 break;
+            case 83:
+                this.minxComponent.setMinx(this.kilominxMover.simpleMove((Kilominx) this.minxComponent.getMinx(), "L"));
+                this.minxComponent.repaint();
+                break;
+            case 90:
+                this.minxComponent.setMinx(this.kilominxMover.simpleMove((Kilominx) this.minxComponent.getMinx(), "L'"));
+                this.minxComponent.repaint();
+                break;
         }
     }
 

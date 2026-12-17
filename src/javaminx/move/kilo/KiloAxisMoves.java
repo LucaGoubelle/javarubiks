@@ -2,14 +2,11 @@ package javaminx.move.kilo;
 // @author: LucaGoubelle
 
 import javaminx.data.models.Kilominx;
-import javaminx.move.helpers.KilominxRotateUtils;
 
-public class KiloAxisMoves {
-
-    private final KilominxRotateUtils rotateUtils;
+public class KiloAxisMoves extends KilominxMoves {
 
     public KiloAxisMoves(){
-        this.rotateUtils = new KilominxRotateUtils();
+        super();
     }
 
     public Kilominx moveY(Kilominx minx){

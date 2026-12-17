@@ -3,7 +3,12 @@ package javaminx.move.mega;
 
 import javaminx.data.models.Megaminx;
 
-public class MegaScrambleMoves {
+public class MegaScrambleMoves extends MegaminxMoves {
+
+    public MegaScrambleMoves(){
+        super();
+    }
+
     public Megaminx moveDPP(Megaminx minx){
         //todo: implement this
         return minx;

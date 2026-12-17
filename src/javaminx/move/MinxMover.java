@@ -24,4 +24,5 @@ public abstract class MinxMover {
             throw new MinxMoverException();
         }
     }
+
 }

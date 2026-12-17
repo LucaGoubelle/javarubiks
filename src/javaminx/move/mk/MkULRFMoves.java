@@ -1,6 +1,6 @@
 package javaminx.move.mk;
 // @author: LucaGoubelle
 
-public class MkULRFMoves {
+public class MkULRFMoves extends MasterKilominxMoves {
 
 }

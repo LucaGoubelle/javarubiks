@@ -30,6 +30,7 @@ public class StickerDrawer {
         g2.setColor(this.hmapColor.getOrDefault(color, new Color(32,32,32)));
         g2.fill(p);
         g2.setColor(Color.BLACK);
+        g2.setStroke(new BasicStroke(3));
         g2.draw(p);
     }
 }

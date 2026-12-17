@@ -28,7 +28,7 @@ public class MinxMain {
     }
 
     public static void main(String[] args) throws MinxBuilderException {
-        String puzzleType = "masterKilominx";
+        String puzzleType = "kilominx";
 
         MinxFactory minxFactory = new MinxFactory();
         Minx minx = minxFactory.make(puzzleType);

@@ -2,16 +2,16 @@ package javaminx.move.kilo;
 // @author: LucaGoubelle
 
 import javaminx.data.models.Kilominx;
-import javaminx.move.helpers.KilominxRotateUtils;
 
-public class KiloULRFMoves {
-    private final KilominxRotateUtils rotateUtils;
+public class KiloULRFMoves extends KilominxMoves {
 
     public KiloULRFMoves(){
-        this.rotateUtils = new KilominxRotateUtils();
+        super();
     }
 
     public Kilominx moveU(Kilominx minx){
+        minx.up = this.rotateUtils.rotate(minx.up);
+
         String[] newLeft = this.rotateUtils.genEmptyFace();
         String[] newFront = this.rotateUtils.genEmptyFace();
         String[] newRight = this.rotateUtils.genEmptyFace();
@@ -48,7 +48,29 @@ public class KiloULRFMoves {
     }
 
     public Kilominx moveL(Kilominx minx){
-        //TODO: implement this
+        minx.left = this.rotateUtils.rotate(minx.left);
+
+        String[] newUp = this.rotateUtils.copyFace(minx.up);
+        String[] newFront = this.rotateUtils.copyFace(minx.front);
+        String[] newDL = this.rotateUtils.copyFace(minx.downLeft);
+        String[] newBL = this.rotateUtils.copyFace(minx.backLeft);
+        String[] newAL = this.rotateUtils.copyFace(minx.absLeft);
+
+        minx.front[0] = newUp[4];
+        minx.front[4] = newUp[3];
+
+        minx.up[3] = newBL[1];
+        minx.up[4] = newBL[2];
+
+        minx.downLeft[0] = newFront[0];
+        minx.downLeft[4] = newFront[4];
+
+        minx.absLeft[0] = newDL[4];
+        minx.absLeft[1] = newDL[0];
+
+        minx.backLeft[1] = newAL[0];
+        minx.backLeft[2] = newAL[1];
+
         return minx;
     }
 
@@ -97,4 +119,5 @@ public class KiloULRFMoves {
             minx = this.moveF(minx);
         return minx;
     }
+
 }

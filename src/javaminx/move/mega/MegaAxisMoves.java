@@ -3,7 +3,12 @@ package javaminx.move.mega;
 
 import javaminx.data.models.Megaminx;
 
-public class MegaAxisMoves {
+public class MegaAxisMoves extends MegaminxMoves {
+
+    public MegaAxisMoves(){
+        super();
+    }
+
     public Megaminx moveY(Megaminx minx){
         //todo: implement this
         return minx;
