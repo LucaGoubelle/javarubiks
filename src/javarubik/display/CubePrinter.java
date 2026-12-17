@@ -1,8 +1,8 @@
 package javarubik.display;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 import javarubik.exceptions.CubePrinterException;
-
 import java.util.HashMap;
 
 public class CubePrinter {
@@ -22,15 +22,16 @@ public class CubePrinter {
     /**
      * Print a cube object in the console,
      * throw a CubePrinterException if param cube is not a cube object
-     * @author: LucaGoubelle
      * */
     public void print(Cube cube) throws CubePrinterException {
         try{
-            String content = "";
-            for(String[] row : cube.up) content += this.printRowUpDown(row);
-            for(int i=0;i<cube.front.length;i++) content += this.printRowLFRB(
-                    cube.left[i], cube.front[i], cube.right[i], cube.back[i]);
-            for(String[] row : cube.down) content += this.printRowUpDown(row);
+            StringBuilder content = new StringBuilder();
+            for(String[] row : cube.up)
+                content.append(this.printRowUpDown(row));
+            for(int i=0;i<cube.front.length;i++) content.append(this.printRowLFRB(
+                    cube.left[i], cube.front[i], cube.right[i], cube.back[i]));
+            for(String[] row : cube.down)
+                content.append(this.printRowUpDown(row));
             System.out.println(content);
         } catch(Exception exc){
             throw new CubePrinterException();
@@ -55,4 +56,5 @@ public class CubePrinter {
         content += "\n";
         return content;
     }
+
 }

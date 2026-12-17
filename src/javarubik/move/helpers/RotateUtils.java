@@ -1,4 +1,5 @@
 package javarubik.move.helpers;
+// @author: LucaGoubelle
 
 public class RotateUtils {
 
@@ -51,4 +52,5 @@ public class RotateUtils {
                 face[i][j] = (!newFace[i][j].equals("")) ? newFace[i][j] : face[i][j];
         return face;
     }
+
 }

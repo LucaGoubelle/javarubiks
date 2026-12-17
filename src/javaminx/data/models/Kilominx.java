@@ -1,4 +1,5 @@
 package javaminx.data.models;
+// @author: LucaGoubelle
 
 public class Kilominx extends Minx {
     public String[] up;

@@ -1,4 +1,5 @@
 package javaminx.move.mega;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Megaminx;
 
@@ -70,4 +71,5 @@ public class MegaULRFMoves {
             minx = this.moveF(minx);
         return minx;
     }
+
 }

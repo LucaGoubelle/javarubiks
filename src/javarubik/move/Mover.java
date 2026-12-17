@@ -1,4 +1,5 @@
 package javarubik.move;
+// @author: LucaGoubelle
 
 import java.util.Optional;
 import javarubik.data.Cube;
@@ -18,7 +19,6 @@ public class Mover {
 
     /**
      * Apply a rotation on the passed cube based on the 'move' param
-     * @author: LucaGoubelle
      * */
     public Cube simpleMove(Cube cube, String move){
         return switch (move) {
@@ -83,7 +83,6 @@ public class Mover {
 
     /**
      * Apply mutliples moves on the passed cube based on the 'moves' param
-     * @author: LucaGoubelle
      * */
     public Cube multiMoves(Cube cube, String moves) throws CubeMoveException {
         try {
@@ -95,4 +94,5 @@ public class Mover {
             throw new CubeMoveException();
         }
     }
+
 }

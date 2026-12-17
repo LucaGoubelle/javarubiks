@@ -1,11 +1,11 @@
 package javaminx.move;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Minx;
 import javaminx.exceptions.MinxMoverException;
 
 /**
  * Mother abstract class for minx's mover instances
- * @author: LucaGoubelle
  * */
 public abstract class MinxMover {
 
@@ -13,7 +13,6 @@ public abstract class MinxMover {
 
     /**
      * execute a sequence of rotations, return the altered puzzle
-     * @author: LucaGoubelle
      * */
     public Minx multiMoves(Minx minx, String mvs) throws MinxMoverException {
         try {

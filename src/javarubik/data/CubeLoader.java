@@ -1,4 +1,5 @@
 package javarubik.data;
+// @author: LucaGoubelle
 
 import java.io.FileNotFoundException;
 import java.io.FileReader;

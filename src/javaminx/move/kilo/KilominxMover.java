@@ -1,4 +1,5 @@
 package javaminx.move.kilo;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Kilominx;
 import javaminx.data.models.Minx;

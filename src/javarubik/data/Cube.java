@@ -1,4 +1,5 @@
 package javarubik.data;
+// @author: LucaGoubelle
 
 public class Cube {
     public String[][] back;
@@ -11,7 +12,6 @@ public class Cube {
     /**
      * Implementing Rubiks cube data model, each attribute is a face of the puzzle,
      * a face is a String[][] representing color of sticker
-     * @author: LucaGoubelle
      * */
     public Cube(String[][] back, String[][] up, String[][] front, String[][] left, String[][] right, String[][] down){
         this.back = back;

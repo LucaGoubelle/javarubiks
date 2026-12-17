@@ -1,4 +1,5 @@
 package javaminx.data.builders;
+// @author: LucaGoubelle
 
 import javaminx.data.models.MasterKilominx;
 import javaminx.data.models.Minx;
@@ -40,4 +41,5 @@ public class MasterKilominxBuilder extends MinxBuilder {
                 }
         };
     }
+
 }

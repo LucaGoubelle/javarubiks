@@ -1,4 +1,5 @@
 package javaminx.move.mega;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Megaminx;
 

@@ -1,4 +1,5 @@
 package javarubik.move;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 
@@ -90,4 +91,5 @@ public class AxisMoves extends Moves {
             cube = this.moveZ(cube);
         return cube;
     }
+
 }

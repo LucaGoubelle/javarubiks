@@ -1,4 +1,5 @@
 package javaminx.data.builders;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Kilominx;
 import javaminx.data.models.Minx;
@@ -29,6 +30,6 @@ public class KilominxBuilder extends MinxBuilder {
         } catch(Exception exc){
             throw new MinxBuilderException();
         }
-
     }
+
 }

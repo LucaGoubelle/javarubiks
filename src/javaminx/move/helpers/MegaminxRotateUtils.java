@@ -1,10 +1,10 @@
 package javaminx.move.helpers;
+// @author: LucaGoubelle
 
 public class MegaminxRotateUtils {
     public String[][] genEmptyFace(){
         return new String[][]{
-                {"","","","","", "","","","",""},
-                {""}
+            {"","","","","", "","","","",""}, {""}
         };
     }
 

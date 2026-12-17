@@ -1,4 +1,5 @@
 package javaminx.data.builders;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Megaminx;
 import javaminx.data.models.Minx;
@@ -37,4 +38,5 @@ public class MegaminxBuilder extends MinxBuilder {
             throw new MinxBuilderException();
         }
     }
+
 }

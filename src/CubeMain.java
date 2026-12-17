@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import javarubik.data.Cube;
 import javarubik.data.CubeBuilder;
 
@@ -34,4 +35,5 @@ public class CubeMain {
         frame.addKeyListener(keyListener);
         return frame;
     }
+
 }

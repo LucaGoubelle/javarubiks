@@ -1,4 +1,5 @@
 package javaminx.data.builders;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Minx;
 import javaminx.exceptions.MinxBuilderException;

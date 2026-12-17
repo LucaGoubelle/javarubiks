@@ -1,4 +1,5 @@
 package javarubik.data;
+// @author: LucaGoubelle
 
 import java.util.HashMap;
 
@@ -8,7 +9,6 @@ public class CubeStrDumper {
 
     /**
      * Create a string object with sequence of char corresponding to color of sticker
-     * @Author: LucaGoubelle
      * */
     public CubeStrDumper(){
         this.hmap = new HashMap<>();

@@ -1,4 +1,5 @@
 package javarubik.data;
+// @author: LucaGoubelle
 
 import javarubik.exceptions.CubeBuilderException;
 
@@ -6,7 +7,6 @@ public class CubeBuilder {
 
     /**
      * Build a face on the Rubik's cube, take the size of the face and the element to fill
-     * @author: LucaGoubelle
      * */
     private String[][] buildFace(int size, String elem){
         String[][] face = new String[size][size];
@@ -18,7 +18,6 @@ public class CubeBuilder {
 
     /**
      * Build a virgin Rubik's cube (full cube) of size NxNxN
-     * @author: LucaGoubelle
      * */
     public Cube build(int size) throws CubeBuilderException {
         try{
@@ -33,4 +32,5 @@ public class CubeBuilder {
             throw new CubeBuilderException();
         }
     }
+
 }

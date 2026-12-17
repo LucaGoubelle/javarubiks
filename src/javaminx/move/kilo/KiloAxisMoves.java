@@ -1,4 +1,5 @@
 package javaminx.move.kilo;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Kilominx;
 import javaminx.move.helpers.KilominxRotateUtils;
@@ -47,4 +48,5 @@ public class KiloAxisMoves {
             minx = this.moveY(minx);
         return minx;
     }
+
 }

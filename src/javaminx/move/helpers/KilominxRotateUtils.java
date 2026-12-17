@@ -1,4 +1,5 @@
 package javaminx.move.helpers;
+// @author: LucaGoubelle
 
 import java.util.Arrays;
 
@@ -43,7 +44,7 @@ public class KilominxRotateUtils {
 
     public String[] transfert(String[] face, String[] newFace){
         for(int i=0;i< face.length;i++)
-            face[i] = (!newFace[i].equals("")) ? newFace[i] : face[i] ;
+            face[i] = (!newFace[i].isEmpty()) ? newFace[i] : face[i] ;
         return face;
     }
 }

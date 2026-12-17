@@ -1,4 +1,5 @@
 package javaminx.move.helpers;
+// @author: LucaGoubelle
 
 public class MasterKilominxRotateUtils {
 

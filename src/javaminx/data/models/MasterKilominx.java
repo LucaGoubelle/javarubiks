@@ -1,4 +1,5 @@
 package javaminx.data.models;
+// @author: LucaGoubelle
 
 public class MasterKilominx extends Minx {
     public String[][] up;
@@ -18,7 +19,6 @@ public class MasterKilominx extends Minx {
             String[][] up, String[][] front, String[][] left, String[][] right,
             String[][] downLeft, String[][] downRight, String[][] backLeft, String[][] backRight,
             String[][] absLeft, String[][] absRight, String[][] back, String[][] down
-
     ){
         this.up = up;
         this.front = front;
@@ -33,4 +33,5 @@ public class MasterKilominx extends Minx {
         this.back = back;
         this.down = down;
     }
+
 }

@@ -1,4 +1,5 @@
 package javarubik.move;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 

@@ -1,4 +1,5 @@
 package javaminx.data.models;
+// @author: LucaGoubelle
 
 public class Megaminx extends Minx {
     public String[][] up;
@@ -33,4 +34,5 @@ public class Megaminx extends Minx {
         this.back = back;
         this.down = down;
     }
+
 }

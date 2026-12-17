@@ -1,7 +1,7 @@
 package javarubik.move;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
-
 import java.util.Optional;
 
 public class WMoves extends Moves {
@@ -207,4 +207,5 @@ public class WMoves extends Moves {
             cube = this.moveFw(cube, nbLayer);
         return cube;
     }
+
 }

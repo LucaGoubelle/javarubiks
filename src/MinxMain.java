@@ -1,3 +1,4 @@
+// @author: LucaGoubelle
 import javaminx.data.models.Minx;
 import javaminx.data.MinxFactory;
 
@@ -39,4 +40,5 @@ public class MinxMain {
 
         minxComponent.paintComponent(frame.getGraphics());
     }
+
 }

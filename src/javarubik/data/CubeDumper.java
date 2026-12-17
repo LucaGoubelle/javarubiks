@@ -1,4 +1,5 @@
 package javarubik.data;
+// @author: LucaGoubelle
 
 public class CubeDumper {
     private String genRow(String[] row){
@@ -22,7 +23,6 @@ public class CubeDumper {
 
     /**
      * Generate a JSON String from a cube object
-     * @author: LucaGoubelle
      * */
     public String dump(Cube cube){
         String content = "{\n";
@@ -36,4 +36,5 @@ public class CubeDumper {
         content += "\n}\n";
         return content;
     }
+
 }

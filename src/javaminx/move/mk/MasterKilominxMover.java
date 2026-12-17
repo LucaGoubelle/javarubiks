@@ -1,4 +1,5 @@
 package javaminx.move.mk;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Minx;
 import javaminx.move.MinxMover;
@@ -43,4 +44,5 @@ public class MasterKilominxMover extends MinxMover {
             default -> minx;
         };
     }
+
 }

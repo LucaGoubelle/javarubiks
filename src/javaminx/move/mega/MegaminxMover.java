@@ -1,7 +1,7 @@
 package javaminx.move.mega;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Minx;
-
 import javaminx.move.MinxMover;
 
 public class MegaminxMover extends MinxMover {
@@ -44,4 +44,5 @@ public class MegaminxMover extends MinxMover {
             default -> minx;
         };
     }
+
 }

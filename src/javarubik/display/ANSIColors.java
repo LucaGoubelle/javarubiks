@@ -3,7 +3,6 @@ package javarubik.display;
 /**
  * Class for ANSI colors code in console,
  * usefull to print colors in console
- * @author: LucaGoubelle
  * */
 public class ANSIColors {
     public static final  String ANSI_RESET = "\u001B[0m";
