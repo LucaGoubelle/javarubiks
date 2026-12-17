@@ -1,11 +1,12 @@
 package solverHelpers.advanced;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 
 import java.util.HashMap;
 
 public class PLLScanner {
-    private HashMap<String, String> hmap;
+    private final HashMap<String, String> hmap;
 
     public PLLScanner(){
         this.hmap = new HashMap<>();
@@ -18,7 +19,6 @@ public class PLLScanner {
     /**
      * scan PLL (Permutation Last Layer) config,
      * return a string of char colors
-     * @author: LucaGoubelle
      * */
     public String scanPLL(Cube cube){
         StringBuilder result = new StringBuilder();

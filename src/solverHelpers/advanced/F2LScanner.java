@@ -1,4 +1,5 @@
 package solverHelpers.advanced;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 

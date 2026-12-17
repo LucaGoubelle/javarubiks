@@ -1,4 +1,5 @@
 package solverHelpers;
+// @author: LucaGoubelle
 
 import java.util.Arrays;
 

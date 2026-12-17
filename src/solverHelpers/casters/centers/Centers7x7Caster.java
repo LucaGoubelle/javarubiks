@@ -1,4 +1,5 @@
 package solverHelpers.casters.centers;
+// @author: LucaGoubelle
 
 public class Centers7x7Caster extends CenterCaster {
 

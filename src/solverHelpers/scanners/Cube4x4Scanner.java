@@ -1,4 +1,5 @@
 package solverHelpers.scanners;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 
@@ -8,7 +9,6 @@ public class Cube4x4Scanner extends Cube3x3Scanner {
 
     /**
      * scan a centerpiece based on orient and coord params
-     * @author: LucaGoubelle
      * */
     public String scanCenter(Cube cube, String orient, int[] coord){
         HashMap<String, String> hmap = new HashMap<>();
@@ -25,7 +25,6 @@ public class Cube4x4Scanner extends Cube3x3Scanner {
 
     /**
      * scan an edge on 4x4 cube based on orient param
-     * @author: LucaGoubelle
      * */
     public String scanEdge(Cube cube, String orient){
         HashMap<String, String> hmap = new HashMap<>();
@@ -59,4 +58,5 @@ public class Cube4x4Scanner extends Cube3x3Scanner {
 
         return hmap.getOrDefault(orient, "???");
     }
+
 }

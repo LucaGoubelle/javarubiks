@@ -1,4 +1,5 @@
 package solverHelpers;
+// @author: LucaGoubelle
 
 public class CubeAlgorithms {
     // BASICS

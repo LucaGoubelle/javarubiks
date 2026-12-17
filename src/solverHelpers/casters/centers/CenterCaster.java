@@ -1,4 +1,5 @@
 package solverHelpers.casters.centers;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 
@@ -41,4 +42,5 @@ public class CenterCaster {
     protected String[][] extractCenters(String[][] actualFace) {
         return new String[][]{};
     }
+
 }

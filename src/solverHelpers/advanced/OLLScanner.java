@@ -1,4 +1,5 @@
 package solverHelpers.advanced;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 import solverHelpers.casters.CrownCaster;
@@ -19,7 +20,6 @@ public class OLLScanner {
     /**
      * Scan the OLL (Orienting Last Layer) config,
      * return a string of bits based on yellow color or not
-     * @author: LucaGoubelle
      * */
     public String scanOLL(Cube cube){
         List<List<String>> crown = this.scanner.scanCrown(cube);

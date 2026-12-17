@@ -3,7 +3,7 @@ package solversMinx.solverMegaminx.handlers.firstFace;
 import javaminx.data.models.Megaminx;
 import javaminx.exceptions.MinxMoverException;
 
-import minxSolverHelpers.megaminx.MegaminxEdgeSeeker;
+import solverHelpers.megaminx.MegaminxEdgeSeeker;
 import solversMinx.solverMegaminx.handlers.Handler;
 import solversMinx.solverMegaminx.processors.firstEdges.WBProcessor;
 import solversMinx.solverMegaminx.processors.firstEdges.WRProcessor;

@@ -1,4 +1,5 @@
 package solverHelpers.scanners;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 
@@ -8,7 +9,6 @@ public class Cube2x2Scanner {
 
     /**
      * scan a corner based on orient param
-     * @author: LucaGoubelle
      * */
     public String scanCorner(Cube cube, String orient){
         HashMap<String, String> hmap = new HashMap<>();
@@ -29,7 +29,6 @@ public class Cube2x2Scanner {
 
     /**
      * return full information about all the corners
-     * @author: LucaGoubelle
      * */
     public HashMap<String, String> scanCorners(Cube cube){
         HashMap<String, String> hmap = new HashMap<>();

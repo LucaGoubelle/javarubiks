@@ -1,4 +1,5 @@
 package solverHelpers;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 
@@ -10,7 +11,6 @@ public class CrownScanner {
 
     /**
      * scan the up crown of the cube
-     * @author: LucaGoubelle
      * */
     public List<List<String>> scanCrown(Cube cube){
         List<List<String>> crown = new ArrayList<>();

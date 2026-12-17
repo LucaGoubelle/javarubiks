@@ -1,4 +1,5 @@
 package solverHelpers.seekers;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 
@@ -16,7 +17,6 @@ public class Edge3Seeker {
 
     /**
      * seek an edge based on color posibilities
-     * @author: LucaGoubelle
      * */
     public String seekEdge(Cube cube, List<String> posibilities){
         String targetedOrient = "";
@@ -31,4 +31,5 @@ public class Edge3Seeker {
         }
         return targetedOrient+"::"+targetedColors;
     }
+
 }

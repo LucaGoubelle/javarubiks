@@ -1,17 +1,19 @@
-package minxSolverHelpers.kilominx;
+package solverHelpers.megaminx;
+// @author: LucaGoubelle
 
-import javaminx.data.models.Kilominx;
+import javaminx.data.models.Megaminx;
 
 import java.util.*;
 
-public class KilominxCornerSeeker {
-    private final KilominxScanner scanner;
+public class MegaminxCornerSeeker {
 
-    public KilominxCornerSeeker(){
-        this.scanner = new KilominxScanner();
+    private final MegaminxScanner scanner;
+
+    public MegaminxCornerSeeker(){
+        this.scanner = new MegaminxScanner();
     }
 
-    public String seekCorner(Kilominx minx, List<String> possibilities){
+    public String seekCorner(Megaminx minx, List<String> possibilities){
         String targetedOrient = "";
         String targetedColors = "";
         HashMap<String, String> corners = this.scanner.scanCorners(minx);
@@ -23,4 +25,5 @@ public class KilominxCornerSeeker {
             }
         return targetedOrient+"::"+targetedColors;
     }
+
 }

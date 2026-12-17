@@ -3,7 +3,7 @@ package solversMinx.solverKilominx.handlers;
 import javaminx.data.models.Kilominx;
 import javaminx.exceptions.MinxMoverException;
 
-import minxSolverHelpers.kilominx.KilominxCornerSeeker;
+import solverHelpers.kilominx.KilominxCornerSeeker;
 
 import solversMinx.solverKilominx.processors.firstCorners.WBYProcessor;
 import solversMinx.solverKilominx.processors.firstCorners.WGPProcessor;

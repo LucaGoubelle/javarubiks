@@ -1,4 +1,5 @@
 package solverHelpers.seekers;
+// @author: LucaGoubelle
 
 import javarubik.data.Cube;
 
@@ -15,7 +16,6 @@ public class Corner2Seeker {
 
     /**
      * seek a corner based on color posibilities
-     * @author: LucaGoubelle
      * */
     public String seekCorner(Cube cube, List<String> posibilities){
         String targetedOrient = "";
@@ -29,4 +29,5 @@ public class Corner2Seeker {
             }
         return targetedOrient+"::"+targetedColors;
     }
+
 }

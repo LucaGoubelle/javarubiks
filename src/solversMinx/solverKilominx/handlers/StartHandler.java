@@ -3,8 +3,8 @@ package solversMinx.solverKilominx.handlers;
 import javaminx.data.models.Kilominx;
 import javaminx.exceptions.MinxMoverException;
 
-import minxSolverHelpers.kilominx.KilominxCornerSeeker;
-import minxSolverHelpers.kilominx.KilominxScanner;
+import solverHelpers.kilominx.KilominxCornerSeeker;
+import solverHelpers.kilominx.KilominxScanner;
 import solversMinx.solverKilominx.processors.firstCorners.WBRProcessor;
 
 import java.util.List;

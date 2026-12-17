@@ -1,4 +1,5 @@
-package minxSolverHelpers.megaminx;
+package solverHelpers.megaminx;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Megaminx;
 

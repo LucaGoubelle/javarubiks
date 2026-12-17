@@ -1,4 +1,5 @@
-package minxSolverHelpers.kilominx;
+package solverHelpers.kilominx;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Kilominx;
 
