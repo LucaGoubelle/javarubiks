@@ -1,13 +1,16 @@
 package javaminxIHM.helpers;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Megaminx;
 
 import java.awt.*;
 
 public class MegaminxDrawer {
-    private StickerDrawer stickerDrawer;
+    private final StickerDrawer stickerDrawer;
+    private final PolygonBuilder polygonBuilder;
     public MegaminxDrawer(){
         this.stickerDrawer = new StickerDrawer();
+        this.polygonBuilder = new PolygonBuilder();
     }
     public void drawBody(Graphics2D g2){
         Polygon body = new Polygon(
@@ -37,6 +40,7 @@ public class MegaminxDrawer {
         this.stickerDrawer.drawSticker(g2, p3, minx.up[0][2]);
         this.stickerDrawer.drawSticker(g2, p4, minx.up[0][3]);
         this.stickerDrawer.drawSticker(g2, p5, minx.up[0][4]);
+
         this.stickerDrawer.drawSticker(g2, p6, minx.up[0][5]);
         this.stickerDrawer.drawSticker(g2, p7, minx.up[0][6]);
         this.stickerDrawer.drawSticker(g2, p8, minx.up[0][7]);
@@ -65,6 +69,7 @@ public class MegaminxDrawer {
         this.stickerDrawer.drawSticker(g2, p3, minx.front[0][2]);
         this.stickerDrawer.drawSticker(g2, p4, minx.front[0][3]);
         this.stickerDrawer.drawSticker(g2, p5, minx.front[0][4]);
+
         this.stickerDrawer.drawSticker(g2, p6, minx.front[0][5]);
         this.stickerDrawer.drawSticker(g2, p7, minx.front[0][6]);
         this.stickerDrawer.drawSticker(g2, p8, minx.front[0][7]);
@@ -75,22 +80,77 @@ public class MegaminxDrawer {
     }
 
     public void drawLeft(Graphics2D g2, Megaminx minx){
-        //Polygon pn = new Polygon(new int[]{}, new int[]{}, 4);
-        //this.stickerDrawer.drawSticker(g2, pn, minx.front[0][0]);
+        Polygon p1 = this.polygonBuilder.build(new int[][] {{56,40}, {64,50}, {50,71}, {43,61}});
+        Polygon p2 = this.polygonBuilder.build(new int[][] {{67,52}, {70,56}, {60,83}, {52,74}});
+        Polygon p3 = this.polygonBuilder.build(new int[][] {{72,58}, {81,68}, {71,98}, {62,87}});
+        Polygon p4 = this.polygonBuilder.build(new int[][] {{60,93}, {69,105}, {67,114}, {52,120}});
+        Polygon p5 = this.polygonBuilder.build(new int[][] {{64,122}, {55,151}, {41,156}, {50,127}});
+
+        Polygon p6 = this.polygonBuilder.build(new int[][] {{46,129}, {38,158}, {33,159}, {34,133}});
+        Polygon p7 = this.polygonBuilder.build(new int[][] {{31,135}, {31,160}, {18,165}, {19,140}});
+        Polygon p8 = this.polygonBuilder.build(new int[][] {{31,107}, {31,129}, {19,134}, {19,126}});
+        Polygon p9 = this.polygonBuilder.build(new int[][] {{32,79}, {32,101}, {20,120}, {20,98}});
+        Polygon p10 = this.polygonBuilder.build(new int[][] {{39,67}, {48,77}, {35,96}, {35,73}});
+
+        Polygon p11 = this.polygonBuilder.build(new int[][] {{49,79}, {59,91}, {49,121}, {34,128}, {34,101}});
+
+        this.stickerDrawer.drawSticker(g2, p1, minx.left[0][0]);
+        this.stickerDrawer.drawSticker(g2, p2, minx.left[0][1]);
+        this.stickerDrawer.drawSticker(g2, p3, minx.left[0][2]);
+        this.stickerDrawer.drawSticker(g2, p4, minx.left[0][3]);
+        this.stickerDrawer.drawSticker(g2, p5, minx.left[0][4]);
+
+        this.stickerDrawer.drawSticker(g2, p6, minx.left[0][5]);
+        this.stickerDrawer.drawSticker(g2, p7, minx.left[0][6]);
+        this.stickerDrawer.drawSticker(g2, p8, minx.left[0][7]);
+        this.stickerDrawer.drawSticker(g2, p9, minx.left[0][8]);
+        this.stickerDrawer.drawSticker(g2, p10, minx.left[0][9]);
+
+        this.stickerDrawer.drawSticker(g2, p11, minx.left[1][0]);
     }
 
     public void drawRight(Graphics2D g2, Megaminx minx){
-        //Polygon pn = new Polygon(new int[]{}, new int[]{}, 4);
-        //this.stickerDrawer.drawSticker(g2, pn, minx.front[0][0]);
+        Polygon p1 = this.polygonBuilder.build(new int[][] {{176,66}, {183,56}, {193,84}, {186,95}});
+        Polygon p2 = this.polygonBuilder.build(new int[][] {{184,53}, {187,50}, {201,71}, {194,82}});
+        Polygon p3 = this.polygonBuilder.build(new int[][] {{188,47}, {194,38}, {207,59}, {201,69}});
+        Polygon p4 = this.polygonBuilder.build(new int[][] {{211,64}, {215,70}, {216,93}, {204,74}});
+        Polygon p5 = this.polygonBuilder.build(new int[][] {{217,76}, {228,94}, {231,116}, {219,97}});
+
+        Polygon p6 = this.polygonBuilder.build(new int[][] {{220,103}, {232,122}, {233,130}, {222,125}});
+        Polygon p7 = this.polygonBuilder.build(new int[][] {{223,131}, {233,136}, {236,161}, {225,156}});
+        Polygon p8 = this.polygonBuilder.build(new int[][] {{210,126}, {220,130}, {222,155}, {219,153}});
+        Polygon p9 = this.polygonBuilder.build(new int[][] {{194,119}, {207,124}, {216,153}, {204,148}});
+        Polygon p10 = this.polygonBuilder.build(new int[][] {{195,91}, {204,117}, {192,112}, {189,102}});
+
+        Polygon p11 = this.polygonBuilder.build(new int[][] {{196,88}, {203,76}, {217,98}, {220,124}, {207,118}});
+
+        this.stickerDrawer.drawSticker(g2, p1, minx.right[0][0]);
+        this.stickerDrawer.drawSticker(g2, p2, minx.right[0][1]);
+        this.stickerDrawer.drawSticker(g2, p3, minx.right[0][2]);
+        this.stickerDrawer.drawSticker(g2, p4, minx.right[0][3]);
+        this.stickerDrawer.drawSticker(g2, p5, minx.right[0][4]);
+
+        this.stickerDrawer.drawSticker(g2, p6, minx.right[0][5]);
+        this.stickerDrawer.drawSticker(g2, p7, minx.right[0][6]);
+        this.stickerDrawer.drawSticker(g2, p8, minx.right[0][7]);
+        this.stickerDrawer.drawSticker(g2, p9, minx.right[0][8]);
+        this.stickerDrawer.drawSticker(g2, p10, minx.right[0][9]);
+
+        this.stickerDrawer.drawSticker(g2, p11, minx.right[1][0]);
     }
 
     public void drawDownLeft(Graphics2D g2, Megaminx minx) {
-        //Polygon pn = new Polygon(new int[]{}, new int[]{}, 4);
-        //this.stickerDrawer.drawSticker(g2, pn, minx.front[0][0]);
+        //todo: draw other sticker
+        Polygon p11 = this.polygonBuilder.build(new int[][] {{70,184}, {97,203}, {97,217}, {71,209}, {55,189}});
+
+        this.stickerDrawer.drawSticker(g2, p11, minx.downLeft[1][0]);
     }
 
     public void drawDownRight(Graphics2D g2, Megaminx minx) {
-        //Polygon pn = new Polygon(new int[]{}, new int[]{}, 4);
-        //this.stickerDrawer.drawSticker(g2, pn, minx.front[0][0]);
+        //todo: draw other sticker
+        Polygon p11 = this.polygonBuilder.build(new int[][]{{189,181}, {201,185}, {184,207}, {161,216}, {162,202}});
+
+        this.stickerDrawer.drawSticker(g2, p11, minx.downRight[1][0]);
     }
+
 }
