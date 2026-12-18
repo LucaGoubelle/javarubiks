@@ -1,15 +1,14 @@
-package javaminxIHM.helpers;
+package javaminxIHM.drawers;
 
 import javaminx.data.models.Kilominx;
 
 import java.awt.*;
 
-public class KilominxDrawer {
-    private StickerDrawer stickerDrawer;
-    public KilominxDrawer(){
-        this.stickerDrawer = new StickerDrawer();
-    }
+public class KilominxDrawer extends MinxDrawer {
 
+    public KilominxDrawer(){
+        super();
+    }
 
     public void drawUp(Graphics2D g2, Kilominx minx){
         Polygon p1 = new Polygon(new int[]{250,320,250,179}, new int[]{7,30,73,30}, 4);

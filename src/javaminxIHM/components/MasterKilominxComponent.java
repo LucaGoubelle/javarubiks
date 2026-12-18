@@ -1,7 +1,8 @@
 package javaminxIHM.components;
+// @author: LucaGoubelle
 
 import javaminx.data.models.MasterKilominx;
-import javaminxIHM.helpers.MasterKilominxDrawer;
+import javaminxIHM.drawers.MasterKilominxDrawer;
 
 import java.awt.*;
 

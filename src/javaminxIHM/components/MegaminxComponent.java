@@ -1,7 +1,8 @@
 package javaminxIHM.components;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Megaminx;
-import javaminxIHM.helpers.MegaminxDrawer;
+import javaminxIHM.drawers.MegaminxDrawer;
 
 import java.awt.*;
 

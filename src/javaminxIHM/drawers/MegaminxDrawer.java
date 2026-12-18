@@ -1,17 +1,16 @@
-package javaminxIHM.helpers;
+package javaminxIHM.drawers;
 // @author: LucaGoubelle
 
 import javaminx.data.models.Megaminx;
 
 import java.awt.*;
 
-public class MegaminxDrawer {
-    private final StickerDrawer stickerDrawer;
-    private final PolygonBuilder polygonBuilder;
+public class MegaminxDrawer extends MinxDrawer {
+
     public MegaminxDrawer(){
-        this.stickerDrawer = new StickerDrawer();
-        this.polygonBuilder = new PolygonBuilder();
+        super();
     }
+
     public void drawBody(Graphics2D g2){
         Polygon body = new Polygon(new int[]{123,193,230,237,192,129,61,17,19,57},
                 new int[]{20,35,94,164,219,246,222,169,97,37}, 10);

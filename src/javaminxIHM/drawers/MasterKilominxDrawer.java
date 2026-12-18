@@ -1,15 +1,14 @@
-package javaminxIHM.helpers;
+package javaminxIHM.drawers;
 // @author: LucaGoubelle
 
 import javaminx.data.models.MasterKilominx;
 
 import java.awt.*;
 
-public class MasterKilominxDrawer {
-    private final StickerDrawer stickerDrawer;
+public class MasterKilominxDrawer extends MinxDrawer {
 
     public MasterKilominxDrawer(){
-        this.stickerDrawer = new StickerDrawer();
+        super();
     }
 
     public void drawUp(Graphics2D g2, MasterKilominx minx){
