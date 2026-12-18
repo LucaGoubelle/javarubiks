@@ -2,12 +2,13 @@ package javaminxIHM.helpers;
 
 import java.awt.*;
 import java.util.ArrayList;
+import java.util.List;
 
 public class PolygonBuilder {
 
     public Polygon build(int[][] coords){
-        ArrayList<Integer> xs = new ArrayList<>();
-        ArrayList<Integer> ys = new ArrayList<>();
+        List<Integer> xs = new ArrayList<>();
+        List<Integer> ys = new ArrayList<>();
         for(int[] pt : coords){
             xs.add(pt[0]);
             ys.add(pt[1]);

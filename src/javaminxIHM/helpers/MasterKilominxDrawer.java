@@ -1,4 +1,5 @@
 package javaminxIHM.helpers;
+// @author: LucaGoubelle
 
 import javaminx.data.models.MasterKilominx;
 

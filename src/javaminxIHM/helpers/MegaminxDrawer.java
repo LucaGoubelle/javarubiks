@@ -13,11 +13,8 @@ public class MegaminxDrawer {
         this.polygonBuilder = new PolygonBuilder();
     }
     public void drawBody(Graphics2D g2){
-        Polygon body = new Polygon(
-                new int[]{123,193,230,237,192,129,61,17,19,57},
-                new int[]{20,35,94,164,219,246,222,169,97,37},
-                10
-        );
+        Polygon body = new Polygon(new int[]{123,193,230,237,192,129,61,17,19,57},
+                new int[]{20,35,94,164,219,246,222,169,97,37}, 10);
         g2.setColor(Color.BLACK);
         g2.fill(body);
     }
@@ -140,15 +137,61 @@ public class MegaminxDrawer {
     }
 
     public void drawDownLeft(Graphics2D g2, Megaminx minx) {
-        //todo: draw other sticker
+        Polygon p1 = this.polygonBuilder.build(new int[][]{{57,157}, {82,174}, {67,179}, {43,162}});
+        Polygon p2 = this.polygonBuilder.build(new int[][]{{89,179}, {96,184}, {96,199}, {74,183}});
+        Polygon p3 = this.polygonBuilder.build(new int[][]{{103,189}, {128,206}, {127,220}, {103,204}});
+        Polygon p4 = this.polygonBuilder.build(new int[][]{{103,207}, {127,224}, {127,228}, {103,220}});
+        Polygon p5 = this.polygonBuilder.build(new int[][]{{103,223}, {127,231}, {127,244}, {103,235}});
+
+        Polygon p6 = this.polygonBuilder.build(new int[][]{{97,221}, {97,233}, {89,231}, {75,213}});
+        Polygon p7 = this.polygonBuilder.build(new int[][]{{48,204}, {70,212}, {84,228}, {62,221}});
+        Polygon p8 = this.polygonBuilder.build(new int[][]{{52,189}, {66,207}, {44,200}, {38,194}});
+        Polygon p9 = this.polygonBuilder.build(new int[][]{{32,165}, {49,185}, {35,188}, {20,170}});
+        Polygon p10 = this.polygonBuilder.build(new int[][]{{36,164}, {40,163}, {64,180}, {52,184}});
+
         Polygon p11 = this.polygonBuilder.build(new int[][] {{70,184}, {97,203}, {97,217}, {71,209}, {55,189}});
+
+        this.stickerDrawer.drawSticker(g2, p1, minx.downLeft[0][0]);
+        this.stickerDrawer.drawSticker(g2, p2, minx.downLeft[0][1]);
+        this.stickerDrawer.drawSticker(g2, p3, minx.downLeft[0][2]);
+        this.stickerDrawer.drawSticker(g2, p4, minx.downLeft[0][3]);
+        this.stickerDrawer.drawSticker(g2, p5, minx.downLeft[0][4]);
+
+        this.stickerDrawer.drawSticker(g2, p6, minx.downLeft[0][5]);
+        this.stickerDrawer.drawSticker(g2, p7, minx.downLeft[0][6]);
+        this.stickerDrawer.drawSticker(g2, p8, minx.downLeft[0][7]);
+        this.stickerDrawer.drawSticker(g2, p9, minx.downLeft[0][8]);
+        this.stickerDrawer.drawSticker(g2, p10, minx.downLeft[0][9]);
 
         this.stickerDrawer.drawSticker(g2, p11, minx.downLeft[1][0]);
     }
 
     public void drawDownRight(Graphics2D g2, Megaminx minx) {
-        //todo: draw other sticker
+        Polygon p1 = this.polygonBuilder.build(new int[][]{{204,153}, {215,158}, {191,177}, {178,172}});
+        Polygon p2 = this.polygonBuilder.build(new int[][]{{218,159}, {222,161}, {205,181}, {194,177}});
+        Polygon p3 = this.polygonBuilder.build(new int[][]{{224,161}, {234,165}, {219,185}, {208,181}});
+        Polygon p4 = this.polygonBuilder.build(new int[][]{{204,186}, {215,189}, {210,196}, {190,204}});
+        Polygon p5 = this.polygonBuilder.build(new int[][]{{186,209}, {206,200}, {191,218}, {172,226}});
+
+        Polygon p6 = this.polygonBuilder.build(new int[][]{{181,211}, {167,229}, {160,231}, {161,219}});
+        Polygon p7 = this.polygonBuilder.build(new int[][]{{133,231}, {155,222}, {154,234}, {132,243}});
+        Polygon p8 = this.polygonBuilder.build(new int[][]{{133,223}, {157,206}, {156,218}, {133,228}});
+        Polygon p9 = this.polygonBuilder.build(new int[][]{{134,206}, {158,188}, {157,202}, {133,220}});
+        Polygon p10 = this.polygonBuilder.build(new int[][]{{172,177}, {186,181}, {163,197}, {165,183}});
+
         Polygon p11 = this.polygonBuilder.build(new int[][]{{189,181}, {201,185}, {184,207}, {161,216}, {162,202}});
+
+        this.stickerDrawer.drawSticker(g2, p1, minx.downRight[0][0]);
+        this.stickerDrawer.drawSticker(g2, p2, minx.downRight[0][1]);
+        this.stickerDrawer.drawSticker(g2, p3, minx.downRight[0][2]);
+        this.stickerDrawer.drawSticker(g2, p4, minx.downRight[0][3]);
+        this.stickerDrawer.drawSticker(g2, p5, minx.downRight[0][4]);
+
+        this.stickerDrawer.drawSticker(g2, p6, minx.downRight[0][5]);
+        this.stickerDrawer.drawSticker(g2, p7, minx.downRight[0][6]);
+        this.stickerDrawer.drawSticker(g2, p8, minx.downRight[0][7]);
+        this.stickerDrawer.drawSticker(g2, p9, minx.downRight[0][8]);
+        this.stickerDrawer.drawSticker(g2, p10, minx.downRight[0][9]);
 
         this.stickerDrawer.drawSticker(g2, p11, minx.downRight[1][0]);
     }

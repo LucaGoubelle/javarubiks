@@ -37,8 +37,8 @@ public class MinxMain {
         MinxComponent minxComponent = minxCompFacto.make(puzzleType);
 
         JFrame frame = setFrame(puzzleType, minxComponent);
-
         minxComponent.paintComponent(frame.getGraphics());
+        frame.setVisible(true);
     }
 
 }
