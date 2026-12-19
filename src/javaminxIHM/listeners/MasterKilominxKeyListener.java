@@ -1,4 +1,5 @@
 package javaminxIHM.listeners;
+// @author: LucaGoubelle
 
 import javaminx.move.mk.MasterKilominxMover;
 import javaminxIHM.components.MinxComponent;

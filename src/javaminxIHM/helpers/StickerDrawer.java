@@ -1,11 +1,12 @@
 package javaminxIHM.helpers;
+// @author: LucaGoubelle
 
 import java.awt.*;
 import java.util.HashMap;
 
 public class StickerDrawer {
 
-    private HashMap<String, Color> hmapColor;
+    private final HashMap<String, Color> hmapColor;
 
     public StickerDrawer(){
         this.hmapColor = new HashMap<>();

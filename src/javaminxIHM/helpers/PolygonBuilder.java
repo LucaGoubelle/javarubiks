@@ -1,4 +1,5 @@
 package javaminxIHM.helpers;
+// @author: LucaGoubelle
 
 import java.awt.*;
 import java.util.ArrayList;

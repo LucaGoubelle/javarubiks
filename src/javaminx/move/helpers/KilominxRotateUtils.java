@@ -1,13 +1,9 @@
 package javaminx.move.helpers;
 // @author: LucaGoubelle
 
-import java.util.Arrays;
-
 public class KilominxRotateUtils {
     public String[] genEmptyFace(){
-        String[] face = new String[5];
-        Arrays.fill(face, "");
-        return face;
+        return new String[] {"", "", "", "", ""};
     }
 
     public String[] copyFace(String[] face){
@@ -47,4 +43,5 @@ public class KilominxRotateUtils {
             face[i] = (!newFace[i].isEmpty()) ? newFace[i] : face[i] ;
         return face;
     }
+
 }

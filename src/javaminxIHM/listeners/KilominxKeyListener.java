@@ -1,6 +1,6 @@
 package javaminxIHM.listeners;
+// @author: LucaGoubelle
 
-import javaminx.data.models.Kilominx;
 import javaminx.move.kilo.KilominxMover;
 import javaminxIHM.components.MinxComponent;
 
@@ -20,24 +20,12 @@ public class KilominxKeyListener extends MinxKeyListener implements KeyListener 
     public void keyPressed(KeyEvent keyEvent) {
         System.out.println(keyEvent.getKeyCode());
         switch(keyEvent.getKeyCode()){
-            case 75:
-                this.minxComponent.setMinx(this.kilominxMover.simpleMove((Kilominx) this.minxComponent.getMinx(), "U"));
-                break;
-            case 77:
-                this.minxComponent.setMinx(this.kilominxMover.simpleMove((Kilominx) this.minxComponent.getMinx(), "U'"));
-                break;
-            case 37:
-                this.minxComponent.setMinx(this.kilominxMover.simpleMove((Kilominx) this.minxComponent.getMinx(), "y"));
-                break;
-            case 39:
-                this.minxComponent.setMinx(this.kilominxMover.simpleMove((Kilominx) this.minxComponent.getMinx(), "y'"));
-                break;
-            case 83:
-                this.minxComponent.setMinx(this.kilominxMover.simpleMove((Kilominx) this.minxComponent.getMinx(), "L"));
-                break;
-            case 90:
-                this.minxComponent.setMinx(this.kilominxMover.simpleMove((Kilominx) this.minxComponent.getMinx(), "L'"));
-                break;
+            case 75: this.minxComponent.setMinx(this.kilominxMover.simpleMove(this.minxComponent.getMinx(), "U")); break;
+            case 77: this.minxComponent.setMinx(this.kilominxMover.simpleMove(this.minxComponent.getMinx(), "U'")); break;
+            case 37: this.minxComponent.setMinx(this.kilominxMover.simpleMove(this.minxComponent.getMinx(), "y")); break;
+            case 39: this.minxComponent.setMinx(this.kilominxMover.simpleMove(this.minxComponent.getMinx(), "y'")); break;
+            case 83: this.minxComponent.setMinx(this.kilominxMover.simpleMove(this.minxComponent.getMinx(), "L")); break;
+            case 90: this.minxComponent.setMinx(this.kilominxMover.simpleMove(this.minxComponent.getMinx(), "L'")); break;
         }
         this.minxComponent.repaint();
     }
