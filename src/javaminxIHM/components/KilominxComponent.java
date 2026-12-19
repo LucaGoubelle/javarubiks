@@ -29,6 +29,9 @@ public class KilominxComponent extends MinxComponent {
     }
 
     @Override
+    protected void drawBody(Graphics2D g2) {}
+
+    @Override
     protected void drawUp(Graphics2D g2) {
         this.kiloDrawer.drawUp(g2, (Kilominx) this.minx);
     }

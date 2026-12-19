@@ -21,7 +21,7 @@ public abstract class MinxMover {
                 minx = this.simpleMove(minx, mv);
             return minx;
         } catch(Exception exc) {
-            throw new MinxMoverException();
+            throw new MinxMoverException(exc.getMessage());
         }
     }
 

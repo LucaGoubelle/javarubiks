@@ -8,26 +8,17 @@ import java.awt.event.KeyListener;
 
 public class MasterKilominxKeyListener extends MinxKeyListener implements KeyListener {
 
-    private final MinxComponent minxComponent;
     private final MasterKilominxMover mkMover;
 
     public MasterKilominxKeyListener(MinxComponent minxComponent){
-        this.minxComponent = minxComponent;
+        super(minxComponent);
         this.mkMover = new MasterKilominxMover();
-    }
-    
-    @Override
-    public void keyTyped(KeyEvent keyEvent) {
-
     }
 
     @Override
     public void keyPressed(KeyEvent keyEvent) {
-
+        System.out.println(keyEvent.getKeyCode());
+        this.minxComponent.repaint();
     }
 
-    @Override
-    public void keyReleased(KeyEvent keyEvent) {
-
-    }
 }

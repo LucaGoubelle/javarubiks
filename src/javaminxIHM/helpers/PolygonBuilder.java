@@ -13,9 +13,11 @@ public class PolygonBuilder {
             xs.add(pt[0]);
             ys.add(pt[1]);
         }
-        int[] x = xs.stream().mapToInt(Integer::intValue).toArray();
-        int[] y = ys.stream().mapToInt(Integer::intValue).toArray();
-        return new Polygon(x, y, coords.length);
+        return new Polygon(
+            xs.stream().mapToInt(Integer::intValue).toArray(),
+            ys.stream().mapToInt(Integer::intValue).toArray(),
+            coords.length
+        );
     }
     
 }

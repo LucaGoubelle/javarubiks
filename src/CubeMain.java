@@ -22,6 +22,7 @@ public class CubeMain {
 
         JFrame frame = setFrame(cubeComponent);
         cubeComponent.paintComponent(frame.getGraphics());
+        frame.setVisible(true);
     }
 
     private static JFrame setFrame(CubeComponent cubeComponent){

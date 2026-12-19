@@ -1,4 +1,5 @@
 package javaminxIHM.components;
+// @author: LucaGoubelle
 
 import javaminx.data.models.Minx;
 
@@ -19,6 +20,7 @@ public abstract class MinxComponent extends JComponent {
 
     }
 
+    protected abstract void drawBody(Graphics2D g2);
     protected abstract void drawUp(Graphics2D g2);
     protected abstract void drawFront(Graphics2D g2);
     protected abstract void drawLeft(Graphics2D g2);

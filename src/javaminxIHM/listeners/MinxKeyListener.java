@@ -1,9 +1,17 @@
 package javaminxIHM.listeners;
 
+import javaminxIHM.components.MinxComponent;
+
 import java.awt.event.KeyEvent;
 import java.awt.event.KeyListener;
 
 public class MinxKeyListener implements KeyListener {
+    protected final MinxComponent minxComponent;
+
+    public MinxKeyListener(MinxComponent minxComponent){
+        this.minxComponent = minxComponent;
+    }
+
     @Override
     public void keyTyped(KeyEvent keyEvent) {
 

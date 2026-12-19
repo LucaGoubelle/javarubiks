@@ -28,7 +28,10 @@ public class MasterKilominxComponent extends MinxComponent {
         // clean all
         g2.dispose();
     }
-    
+
+    @Override
+    protected void drawBody(Graphics2D g2) {}
+
     @Override
     protected void drawUp(Graphics2D g2) {
         this.mkDrawer.drawUp(g2, (MasterKilominx) this.minx);

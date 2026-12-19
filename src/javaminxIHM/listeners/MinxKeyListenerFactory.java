@@ -8,7 +8,8 @@ public class MinxKeyListenerFactory {
             case "kilominx" -> new KilominxKeyListener(component);
             case "megaminx" -> new MegaminxKeyListener(component);
             case "masterKilominx" -> new MasterKilominxKeyListener(component);
-            default -> new KilominxKeyListener(component);
+            default -> new MegaminxKeyListener(component);
         };
     }
+
 }

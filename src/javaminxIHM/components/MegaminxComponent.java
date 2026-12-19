@@ -30,6 +30,7 @@ public class MegaminxComponent extends MinxComponent{
         g2.dispose();
     }
 
+    @Override
     protected void drawBody(Graphics2D g2){
         this.megaDrawer.drawBody(g2);
     }
